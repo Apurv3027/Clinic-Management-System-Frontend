@@ -38,12 +38,7 @@ The client application enables efficient management of healthcare processes:
 
 ## Installation
 
-1.  Navigate to the client directory:
-    ```bash
-    cd client
-    ```
-
-2.  Install dependencies:
+1.  Install dependencies:
     ```bash
     npm install
     ```
